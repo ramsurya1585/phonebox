@@ -638,7 +638,7 @@ public sealed class DisplayConfig
     /// </summary>
     [JsonConverter(typeof(OptInBoolJsonConverter))]
     public bool PhoneCardEdit { get; set; }
-    /// <summary>default, amoled, midnight, warm, graphite, white, instrument, terminal, neumorphism, depth or system (white in a light system theme, default in a dark one).</summary>
+    /// <summary>default, amoled, midnight, warm, graphite, white, instrument, terminal, neumorphism, depth, pixel or system (white in a light system theme, default in a dark one).</summary>
     public string Theme { get; set; } = "default";
     /// <summary>Reduce motion and fast widget refreshes on e-ink displays.</summary>
     [JsonConverter(typeof(OptInBoolJsonConverter))]
@@ -2242,7 +2242,7 @@ public sealed partial class ConfigStore(string path)
         if (c.Display.Appearance is { } globalAppearance) globalAppearance.ArtTint = null; // the global level is display.artTint
         c.Display.CustomFontWeights = c.Display.CustomFontWeights?.Normalized();
         c.Display.WidgetFill = Math.Clamp(c.Display.WidgetFill, 0, 100);
-        c.Display.Theme = c.Display.Theme is "amoled" or "midnight" or "warm" or "graphite" or "white" or "instrument" or "terminal" or "neumorphism" or "depth" or "system" ? c.Display.Theme : "default";
+        c.Display.Theme = c.Display.Theme is "amoled" or "midnight" or "warm" or "graphite" or "white" or "instrument" or "terminal" or "neumorphism" or "depth" or "pixel" or "system" ? c.Display.Theme : "default";
         c.Display.Hour12 = Hour12JsonConverter.Normalize(c.Display.Hour12);
         c.Display.ArtTint = ArtTintJsonConverter.Normalize(c.Display.ArtTint);
         c.Display.WeekStart = c.Display.WeekStart is "auto" or "sunday" ? c.Display.WeekStart : "monday";

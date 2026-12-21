@@ -103,6 +103,19 @@ at the default teal the theme uses phosphor green; a chosen accent is kept. With
 animations) nothing blinks and the scanlines are left out. With **e-ink** on (Settings › Display), the scanlines,
 vignette and glow are left out.
 
+## Retro pixel theme
+
+**Settings › Display › Theme › Retro pixel** is a red, orange and black take on an old 3D pixel console.
+
+- **Cards.** Square cards with a light top-left edge, a dark bottom-right edge and a hard black drop shadow.
+- **Type.** The bundled VT323 pixel face, with extruded numerals on the clock and an outlined drop shadow on titles.
+- **Keys.** Shortcut keys and the media play button are raised keys in red, orange and amber that sink when pressed.
+- **Bars.** Memory, disk, media position and volume are a framed black track of orange blocks with a highlight.
+- **Colours.** Metrics are shades of red, orange and amber. Status keeps its order: amber is fine, orange warns, red is an error.
+- **Screen.** Faint static scanlines and dark edges, drawn once. Nothing animates. With reduced motion or e-ink on, the scanlines go; e-ink also drops every shadow.
+
+It goes best with the **Original appearance** preset and a small widget spacing, because the drop shadow reaches 4px past a card.
+
 ## Neumorphism theme
 
 **Settings › Display › Theme › Neumorphism** is soft UI in dark graphite (`#2b2e33`). Cards are the colour of the page

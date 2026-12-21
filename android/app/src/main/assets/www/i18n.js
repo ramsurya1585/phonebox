@@ -644,6 +644,7 @@
       's.display.theme.terminal': 'Terminal',
       's.display.theme.neumorphism': 'Neumorphism',
       's.display.theme.depth': 'Depth',
+      's.display.theme.pixel': 'Retro pixel',
       's.display.accent': 'Accent colour',
       's.display.artTint': 'Tint the background with the album art',
       's.display.orientation': 'Orientation',
